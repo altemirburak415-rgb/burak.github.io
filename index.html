@@ -7,78 +7,42 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Lora:italic,wght@400;700&display=swap');
-        
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: #fdfcfb; /* Gözü yormayan kağıt tonu */
-            color: #2d3436;
-        }
+        body { font-family: 'Inter', sans-serif; background-color: #fdfcfb; color: #2d3436; }
         .serif { font-family: 'Lora', serif; }
         .soft-shadow { box-shadow: 0 4px 20px rgba(0,0,0,0.03); }
     </style>
 </head>
 <body class="max-w-2xl mx-auto px-6 py-12 md:py-24">
 
-    <header class="mb-16">
+    <header class="mb-16 text-center">
         <h1 class="text-3xl font-bold mb-2 tracking-tight">Merhaba, burası benim alanım.</h1>
-        <p class="text-gray-500 italic serif">Acele etmeden, sadece anlamın peşinde...</p>
+        <p class="text-gray-500 italic serif text-lg">Acele etmeden, sadece anlamın peşinde...</p>
     </header>
 
-    <section class="mb-16 p-6 bg-white border border-gray-100 rounded-2xl soft-shadow">
-        <h2 class="text-sm uppercase tracking-widest text-gray-400 font-semibold mb-4">Şu Anda</h2>
-        <p class="leading-relaxed">
-            Şu sıralar <span class="border-b-2 border-yellow-200">dijital sadelik</span> üzerine kafa yoruyorum. 
-            Okuduğum kitaplar arasında kayboluyor ve bu küçük bahçeyi yeşertmeye çalışıyorum.
-        </p>
+    <section class="mb-20 p-8 bg-white border border-stone-200 rounded-3xl soft-shadow text-center">
+        <h2 class="serif text-xl font-bold mb-2">Bahçeye bir söz bırak...</h2>
+        <p class="text-sm text-gray-400 mb-6 italic">Ruhuna dokunan o cümleyi buraya fısılda, bana ulaşsın.</p>
+        
+        <form action="mailto:baltemir475@gmail.com" method="post" enctype="text/plain" class="space-y-4">
+            <textarea name="Mesaj" rows="3" placeholder="Sözünü buraya yaz..." class="w-full p-4 rounded-xl border border-gray-100 bg-stone-50 focus:ring-1 focus:ring-stone-300 outline-none transition-all resize-none"></textarea>
+            <button type="submit" class="bg-stone-800 text-white px-10 py-3 rounded-full hover:bg-black transition-all font-medium text-sm">Gönder</button>
+        </form>
     </section>
-
     <main class="space-y-12">
         <article>
             <span class="text-xs text-gray-400">12 Mart 2024</span>
-            <h3 class="text-xl font-semibold mb-2 hover:text-blue-600 transition-colors">
-                <a href="#">Neden Daha Az, Aslında Daha Fazladır?</a>
-            </h3>
-            <p class="text-gray-600 leading-relaxed">
-                Modern internet bizi sürekli bir şeyler tüketmeye zorluyor. Oysa durup nefes almak, bir cümleyi iki kez okumak bize asıl kimliğimizi hatırlatıyor...
-            </p>
+            <h3 class="text-xl font-semibold mb-2">Neden Daha Az, Aslında Daha Fazladır?</h3>
+            <p class="text-gray-600 leading-relaxed">Modern internet bizi sürekli tüketmeye zorluyor. Oysa durup nefes almak bize asıl kimliğimizi hatırlatıyor...</p>
         </article>
-
         <article>
             <span class="text-xs text-gray-400">05 Mart 2024</span>
-            <h3 class="text-xl font-semibold mb-2 hover:text-blue-600 transition-colors">
-                <a href="#">Sessizliğin Dijital Karşılığı</a>
-            </h3>
-            <p class="text-gray-600 leading-relaxed">
-                Bir web sitesi sadece bilgi vermez, bir his bırakır. Bu hissin huzur olması mümkün mü?
-            </p>
+            <h3 class="text-xl font-semibold mb-2">Sessizliğin Dijital Karşılığı</h3>
+            <p class="text-gray-600 leading-relaxed">Bir web sitesi sadece bilgi vermez, bir his bırakır. Bu hissin huzur olması mümkün mü?</p>
         </article>
     </main>
-<section class="mb-16 p-8 bg-stone-50 border border-stone-200 rounded-3xl soft-shadow">
-    <h2 class="serif text-xl font-bold mb-4">Bahçeye bir söz bırak...</h2>
-    <p class="text-sm text-gray-500 mb-6 italic">Beğendiğin bir cümleyi buraya yaz, bana e-posta olarak ulaşsın.</p>
-    
-    <form action="mailto:senineposta@gmail.com" method="post" enctype="text/plain" class="space-y-4">
-        <textarea 
-            name="Mesaj" 
-            rows="3" 
-            placeholder="Ruhuna dokunan o cümleyi buraya fısılda..." 
-            class="w-full p-4 rounded-xl border border-gray-200 focus:ring-2 focus:ring-stone-300 outline-none transition-all resize-none bg-white"
-        ></textarea>
-        
-        <button 
-            type="submit" 
-            class="bg-stone-800 text-white px-8 py-3 rounded-full hover:bg-stone-700 transition-all font-medium text-sm tracking-wide"
-        >
-            Bahçıvana Gönder
-        </button>
-    </form>
-</section>
-    <footer class="mt-24 pt-8 border-t border-gray-100 text-sm text-gray-400 flex justify-between">
-        <p>© 2024 — Anlam Arayışı</p>
-        <div class="space-x-4">
-            <a href="#" class="hover:text-gray-600">Mektup Yaz</a>
-            <a href="#" class="hover:text-gray-600">RSS</a>
-        </div>
+
+    <footer class="mt-24 pt-8 border-t border-gray-100 text-sm text-gray-400 text-center">
+        <p>© 2026 — Dijital Bahçe</p>
     </footer>
 
 </body>
